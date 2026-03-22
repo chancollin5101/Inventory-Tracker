@@ -1,0 +1,10 @@
+{
+  "name": "Inventory-Tracker-ui",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "echo 'mock build'",
+    "test": "echo 'mock test'",
+    "dev": "echo 'mock dev'"
+  }
+}
